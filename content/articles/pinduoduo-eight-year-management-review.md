@@ -4,14 +4,14 @@ slug: "pinduoduo-eight-year-management-review"
 date: "2026-11-30"
 tag: "企业分析"
 description: "拼多多2018—2026年10场代表性业绩会复盘：从黄峥最初的设想、农业投入、Temu出海到千亿扶持与三年再造一个拼多多，管理层说过的话兑现了多少？深入供应链之后，还能否保持优秀的资本回报率？"
-source: "大金工业、格力电器、美的集团年报及公司披露资料，DupontMaster 整理。"
+source: "PDD Holdings 官方季度业绩公告、SEC 披露文件；Seeking Alpha、StockAnalysis（Quartr）第三方业绩会转录；DupontMaster 中文意译与原创研究点评。"
 author: "DupontMaster 研究院"
 image: "https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/pinduoduo-eight-year-management-review/20261130-cover.webp"
 ---
 
 # 拼多多2018—2026：管理层说过的话，后来都兑现了吗？
 
-最近，我把拼多多从2018年上市以来的历年业绩会重新梳理了一遍。挑选了10场具有代表性的业绩会，从黄峥时代一直看到今天的陈磊、赵佳臻。
+最近，我把拼多多从2018年上市以来的历年业绩会重新梳理了一遍。挑选了10场具有代表性的业绩会，从黄峥时代一直看到今天的陈磊、赵佳臻。\n\n逐场中文译述、分析师问答归纳与杜邦大师点评，已整理为独立档案： [进入拼多多业绩会研究库](/earnings-calls/)。
 
 ![图片](images/image_1796015751_001.png)
 
@@ -432,4 +432,4 @@ Temu的订单量有多少？客单价是多少？单笔订单的经济模型如�
 10.  2026年第三季度：供应链战略阶段性进展
      
 
-财务数据参考：拼多多2025年年报及2026年第三季度业绩公告。
+财务数据参考：PDD Holdings 官方季度业绩公告、年度报告及 SEC 披露文件。PDD Holdings ADS 在纳斯达克上市（NASDAQ: PDD），不是港交所上市公司，因此不以港交所公告作为主要数据来源。第三方转录来源及每场会议的原始链接，见 [拼多多业绩会研究库](/earnings-calls/)。\n\n说明：本文中文内容为第三方公开转录的意译、议题整理和原创点评，不是拼多多官方逐字稿，也不是第三方转录全文的逐句翻译。仅供投资研究参考，不构成投资建议。
