@@ -808,3 +808,92 @@ body.editorial-site .footer-main nav{display:flex;flex-wrap:wrap}
     gap:10px 17px;
   }
 }
+
+
+/* Featured memorial entry on the homepage — restrained gold accent. */
+.buffett-home-feature{
+  display:grid;
+  grid-template-columns:112px minmax(0,1fr) 28px;
+  align-items:center;
+  gap:22px;
+  width:min(780px,100%);
+  margin-top:clamp(25px,3.2svh,36px);
+  padding:19px 22px;
+  color:#17263a;
+  text-decoration:none;
+  background:#f8f6f0;
+  border-left:3px solid #a78b52;
+  border-top:1px solid #e9e2d1;
+  border-bottom:1px solid #e9e2d1;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.buffett-home-feature:hover{
+  background:#f2eee3;
+  border-color:#c2aa78;
+  transform:translateX(3px);
+}
+.buffett-home-feature-mark{
+  color:#a1844b;
+  font-family:var(--serif);
+  font-size:15px;
+  letter-spacing:.04em;
+  white-space:nowrap;
+}
+.buffett-home-feature-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:3px;
+  min-width:0;
+}
+.buffett-home-feature-kicker{
+  color:#9a804b;
+  font-size:10px;
+  font-weight:760;
+  letter-spacing:.14em;
+  line-height:1.7;
+}
+.buffett-home-feature-copy strong{
+  color:#17263a;
+  font-family:var(--serif);
+  font-size:clamp(20px,2vw,25px);
+  font-weight:720;
+  line-height:1.45;
+}
+.buffett-home-feature-desc{
+  color:#697587;
+  font-size:12px;
+  line-height:1.8;
+}
+.buffett-home-feature-arrow{
+  color:#a1844b;
+  font-size:25px;
+  text-align:right;
+}
+@media(max-width:570px){
+  .buffett-home-feature{
+    grid-template-columns:1fr 24px;
+    gap:5px 12px;
+    margin-top:23px;
+    padding:15px 16px;
+  }
+  .buffett-home-feature-mark{
+    grid-column:1;
+    grid-row:1;
+    font-size:12px;
+  }
+  .buffett-home-feature-copy{
+    grid-column:1;
+    grid-row:2;
+  }
+  .buffett-home-feature-kicker{font-size:9px}
+  .buffett-home-feature-copy strong{font-size:20px}
+  .buffett-home-feature-desc{font-size:11px}
+  .buffett-home-feature-arrow{
+    grid-column:2;
+    grid-row:1/3;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .buffett-home-feature{transition:none}
+}
