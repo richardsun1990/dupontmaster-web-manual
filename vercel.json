@@ -7,8 +7,25 @@
     }
   },
   "rewrites": [
-    { "source": "/app", "destination": "https://dupontmaster-mobile-4h0n3y1p6-crazymanrichards-projects.vercel.app" },
-    { "source": "/blog/:slug", "destination": "/blog/:slug.html" },
-    { "source": "/blog/:slug/", "destination": "/blog/:slug.html" }
+    {
+      "source": "/buffett/",
+      "destination": "/buffett/index.html"
+    },
+    {
+      "source": "/buffett",
+      "destination": "/buffett/index.html"
+    },
+    {
+      "source": "/app",
+      "destination": "https://dupontmaster-mobile-4h0n3y1p6-crazymanrichards-projects.vercel.app"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug.html"
+    },
+    {
+      "source": "/blog/:slug/",
+      "destination": "/blog/:slug.html"
+    }
   ]
 }
