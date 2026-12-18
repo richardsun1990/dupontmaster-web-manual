@@ -1,5 +1,25 @@
 [
   {
+    "id": "nvidia-ten-year-management-review",
+    "title": "英伟达十年业绩会及战略复盘",
+    "tag": "企业分析",
+    "tags": [
+      "英伟达",
+      "黄仁勋",
+      "AI芯片",
+      "GPU",
+      "CUDA",
+      "数据中心",
+      "业绩会复盘",
+      "Blackwell"
+    ],
+    "date": "2026-12-18",
+    "image": "https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-cover.webp",
+    "slug": "nvidia-ten-year-management-review",
+    "description": "复盘英伟达2017—2026年十年业绩会与战略演进，追踪从GPU到AI基础设施的扩张、CUDA护城河与管理层承诺的兑现，并讨论未来增长机会与风险。",
+    "href": "/blog/articles/nvidia-ten-year-management-review.html"
+  },
+  {
     "id": "jnby-ten-year-strategy-execution",
     "title": "江南布衣：从设计师品牌到多品牌集团，十年战略执行得怎么样？",
     "tag": "企业分析",

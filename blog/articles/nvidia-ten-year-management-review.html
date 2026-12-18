@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英伟达十年业绩会及战略复盘 - DupontMaster 杜邦大师</title>
+  <meta name="description" content="复盘英伟达2017—2026年十年业绩会与战略演进，追踪从GPU到AI基础设施的扩张、CUDA护城河与管理层承诺的兑现，并讨论未来增长机会与风险。">
+  <link rel="canonical" href="https://www.dupontmaster.com/blog/articles/nvidia-ten-year-management-review.html">
+  <meta property="og:title" content="英伟达十年业绩会及战略复盘">
+  <meta property="og:description" content="复盘英伟达2017—2026年十年业绩会与战略演进，追踪从GPU到AI基础设施的扩张、CUDA护城河与管理层承诺的兑现，并讨论未来增长机会与风险。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.dupontmaster.com/blog/articles/nvidia-ten-year-management-review.html">
+  <meta property="og:image" content="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-cover.webp">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; line-height:1.86; color:#172033; background:#f5f6fa; }
+    .nav { background:#fff; border-bottom:1px solid #e2e6ef; padding:16px 24px; position:sticky; top:0; z-index:100; }
+    .nav a { color:#315be8; text-decoration:none; font-size:15px; margin-right:18px; }
+    .box { max-width:960px; margin:40px auto; background:#fff; border-radius:16px; box-shadow:0 8px 30px rgba(25,39,75,.08); overflow:hidden; }
+    .header { padding:52px 58px 36px; border-bottom:1px solid #e7eaf1; }
+    .tag { display:inline-block; background:rgba(82,74,232,.10); color:#5148dc; padding:5px 13px; border-radius:6px; font-size:13px; margin-bottom:18px; }
+    .title { font-size:40px; font-weight:760; line-height:1.28; margin-bottom:16px; color:#101827; }
+    .desc { color:#63708a; font-size:17px; margin-bottom:14px; }
+    .meta { color:#8b96aa; font-size:14px; }
+    .content { padding:46px 58px 56px; }
+    .content h2 { font-size:27px; line-height:1.45; font-weight:720; margin:48px 0 20px; color:#101827; border-left:5px solid #5c55ea; padding-left:14px; }
+    .content h3 { font-size:21px; font-weight:680; margin:32px 0 14px; color:#101827; }
+    .content p { margin-bottom:21px; font-size:17px; color:#283449; }
+    .content img { width:100%; height:auto; border-radius:10px; margin:30px 0 34px; display:block; border:1px solid #edf0f6; }
+    .content ul,.content ol { margin:20px 0 24px; padding-left:28px; }
+    .content li { margin-bottom:10px; font-size:17px; color:#283449; }
+    .content blockquote { border-left:4px solid #5c55ea; background:#f5f5ff; padding:18px 22px; margin:28px 0; color:#34356f; border-radius:0 8px 8px 0; }
+    .source-box { background:#f8fafc; border:1px solid #e5e9f1; border-radius:10px; padding:18px; margin-top:38px; color:#5e6a7d; font-size:14px; }
+    .cta-box { background:linear-gradient(135deg,#252a55 0%,#5b55e7 100%); color:#fff; padding:32px; border-radius:12px; text-align:center; margin:42px 0; }
+    .cta-box h3 { color:#fff; margin-bottom:10px; }
+    .cta-box p { color:rgba(255,255,255,.83); }
+    .cta-box a { display:inline-block; background:#fff; color:#4f48dc; padding:11px 22px; border-radius:8px; text-decoration:none; font-weight:650; margin-top:14px; }
+    footer { text-align:center; padding:38px; color:#8a94a7; font-size:13px; }
+    @media(max-width:768px) {
+      .box { margin:0; border-radius:0; }
+      .header,.content { padding:26px 22px; }
+      .title { font-size:30px; }
+      .content h2 { font-size:23px; }
+      .content p,.content li { font-size:16px; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/article-v2.css">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="DupontMaster 研究院">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:section" content="企业分析">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://www.dupontmaster.com/blog/articles/nvidia-ten-year-management-review.html#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dupontmaster.com/blog/articles/nvidia-ten-year-management-review.html"},"headline":"英伟达十年业绩会及战略复盘","description":"复盘英伟达2017—2026年十年业绩会与战略演进，追踪从GPU到AI基础设施的扩张、CUDA护城河与管理层承诺的兑现，并讨论未来增长机会与风险。","image":["https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-cover.webp"],"datePublished":"2026-12-18","dateModified":"2026-12-18","articleSection":"企业分析","keywords":["英伟达","黄仁勋","AI芯片","GPU","CUDA","数据中心","业绩会复盘","Blackwell"],"inLanguage":"zh-CN","author":{"@type":"Organization","name":"DupontMaster 研究院","url":"https://www.dupontmaster.com/blog/"},"publisher":{"@type":"Organization","name":"DupontMaster 杜邦大师","url":"https://www.dupontmaster.com/","logo":{"@type":"ImageObject","url":"https://www.dupontmaster.com/icon-512.png"}},"isPartOf":{"@type":"Blog","@id":"https://www.dupontmaster.com/blog/#blog"}}</script>
+  <meta name="keywords" content="英伟达,黄仁勋,AI芯片,GPU,CUDA,数据中心,业绩会复盘,Blackwell">
+  <meta property="article:tag" content="英伟达">
+  <meta property="article:tag" content="黄仁勋">
+  <meta property="article:tag" content="AI芯片">
+  <meta property="article:tag" content="GPU">
+  <meta property="article:tag" content="CUDA">
+  <meta property="article:tag" content="数据中心">
+  <meta property="article:tag" content="业绩会复盘">
+  <meta property="article:tag" content="Blackwell">
+</head>
+<body>
+  <nav class="nav"><a href="/blog/">&larr; 返回博客</a><a href="https://app.dupontmaster.com/">开始分析公司</a></nav>
+  <div class="box">
+    <div class="header">
+      <span class="tag">企业分析</span>
+      <h1 class="title">英伟达十年业绩会及战略复盘</h1>
+      <p class="desc">复盘英伟达2017—2026年十年业绩会与战略演进，追踪从GPU到AI基础设施的扩张、CUDA护城河与管理层承诺的兑现，并讨论未来增长机会与风险。</p>
+      <div class="meta">作者：DupontMaster 研究院 · 2026-12-18</div>
+      <div style="margin-top:16px"><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">英伟达</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">黄仁勋</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">AI芯片</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">GPU</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">CUDA</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">数据中心</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">业绩会复盘</span><span style="display:inline-block;background:#f0f2f8;color:#4a5670;font-size:13px;padding:4px 10px;border-radius:5px;margin:0 6px 6px 0">Blackwell</span></div>
+    </div>
+    <div class="content">
+<p>研究英伟达，很容易得出一个简单的结论：ChatGPT引爆了AI需求，英伟达凭借GPU优势成为最大受益者。</p>
+
+<p>但如果把时间拉长，仔细阅读黄仁勋过去十年的业绩会，就会发现事情并没有这么简单。</p>
+
+<p>早在生成式AI出现之前，英伟达就已经在持续投入GPU计算、CUDA软件生态、数据中心、自动驾驶、机器人和工业仿真。ChatGPT的出现更像是一个产业催化剂，让英伟达过去十多年积累的技术和商业布局突然找到了大规模商业化的出口。</p>
+
+<p>这篇文章选取2017年至2026年具有代表性的业绩会，重点研究管理层当时的战略判断、后续投入和实际经营结果，试图回答一个问题：</p>
+
+<p>英伟达今天的成功，究竟有多少来自长期战略布局，又有多少来自AI产业的时代红利？管理层过去的判断，究竟兑现了多少？</p>
+
+<hr />
+
+<h2>一、2017年：英伟达已经不满足于做一家显卡公司</h2>
+
+<p>2017年2月，英伟达FY2017 Q4业绩会。</p>
+
+<p>当时公司全年营收约69.1亿美元，游戏业务仍然是最重要的收入来源。</p>
+
+<p>但一个值得关注的变化已经出现：数据中心业务在当季实现2.96亿美元收入，同比增长205%。</p>
+
+<p>当时的数据中心业务主要来自深度学习训练、云计算、高性能计算和GPU虚拟化等领域。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-cover.webp" alt="图片"></p>
+
+<p>这场会议中，黄仁勋谈到了一个后来贯穿英伟达十年发展的核心理念：Full Stack Platform（全栈平台）。</p>
+
+<p>他在回答自动驾驶相关问题时，详细解释了英伟达的全栈架构。</p>
+
+<p>从最底层的芯片架构，到系统软件、AI算法框架，再到自动驾驶应用，英伟达希望自己提供一整套完整的解决方案。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-comparison.webp" alt="图片"></p>
+
+<p>这与传统芯片公司的商业模式存在很大区别。</p>
+
+<p>传统芯片公司主要负责设计芯片，客户购买芯片后，自己完成软件开发、系统集成和应用适配。</p>
+
+<p>英伟达则希望把芯片、软件、开发工具和应用平台全部整合起来。</p>
+
+<p>为什么要这么做？</p>
+
+<p>因为单纯依靠芯片性能，很难形成长期稳定的竞争优势。</p>
+
+<p>如果客户使用一颗英伟达GPU，只是因为它比竞争对手快，那么当竞争对手推出性能更好、价格更低的产品时，客户就有可能更换供应商。</p>
+
+<p>但如果客户的软件、算法、开发工具和整个应用体系都建立在CUDA及英伟达的软件平台之上，更换底层硬件就不再是一件简单的事情。</p>
+
+<p>这会产生迁移成本，并逐渐形成生态壁垒。</p>
+
+<p>2017年，黄仁勋还提到，早期AI需求主要来自微软、Facebook、谷歌等大型互联网公司，未来医疗、零售、交通、金融等传统产业也会成为深度学习GPU的重要客户。</p>
+
+<p>这里已经出现了英伟达后来最重要的战略逻辑：不只是销售GPU，而是让更多产业在自己的计算平台上开发产品。</p>
+
+<p>当时的数据中心收入还很小，但管理层已经在为未来的产业布局。</p>
+
+<h2>二、2019年：第一次经营危机，检验管理层的战略判断</h2>
+
+<p>2019年2月，英伟达FY2019 Q4业绩会。</p>
+
+<p>这是我认为非常值得研究的一场会议，因为它展示了管理层在经营困难时的真实判断。</p>
+
+<p>当季英伟达营收22.1亿美元，同比下降24%，游戏业务收入同比下降45%。</p>
+
+<p>管理层解释了三个主要原因：</p>
+
+<p>1、加密货币繁荣时期，渠道积累了大量显卡库存，矿工需求消失后，渠道需要时间消化库存。</p>
+
+<p>2、中国宏观经济环境转弱，消费者购买需求受到影响。</p>
+
+<p>3、新一代RTX 2070、2080显卡的市场接受度低于预期。</p>
+
+<p>尤其第三点值得关注。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image3.webp" alt="图片"></p>
+
+<p>英伟达投入大量研发推出了支持实时光线追踪的RTX架构，但消费者并没有像管理层预期的那样迅速接受新技术。</p>
+
+<p>黄仁勋承认，部分消费者可能在等待更低价格，或者等待更多支持光线追踪的游戏出现。</p>
+
+<p>这说明技术领先不等于消费者愿意立即付费。</p>
+
+<p>企业必须同时解决技术、产品定价和应用生态问题。</p>
+
+<p>不过，在游戏业务下滑的同时，数据中心业务全年收入仍达到29.32亿美元，同比增长52%。</p>
+
+<p>面对分析师对数据中心需求的质疑，黄仁勋强调，英伟达的核心竞争对手不应该仅仅被理解为其他GPU厂商，更重要的是传统CPU计算架构。</p>
+
+<p>他的思路是：未来企业如果希望提升计算效率，就需要把越来越多的计算任务从CPU迁移到GPU。</p>
+
+<p>这不是争夺一个已经存在的GPU市场，而是改变整个数据中心的计算方式。</p>
+
+<p>后来数据中心业务持续增长，说明这个判断具有相当强的前瞻性。</p>
+
+<p>但2019年的RTX销售表现也提醒我们，管理层对技术商业化的时间判断并不总是准确。</p>
+
+<h2>三、2020—2022年：从GPU向整个数据中心系统扩张</h2>
+
+<p>如果说2017年英伟达确立了平台战略，那么2020年至2022年，管理层开始通过收购和自主研发，把这套战略变成真正的系统级竞争优势。</p>
+
+<h3>1. 收购Mellanox：补齐数据中心网络</h3>
+
+<p>2019年3月，英伟达宣布以约69亿美元收购Mellanox，2020年4月完成交易。</p>
+
+<p>这笔收购非常值得研究。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image4.webp" alt="图片"></p>
+
+<p>为什么一家GPU公司要花这么多钱收购网络设备企业？</p>
+
+<p>因为当数据中心只有少量GPU时，芯片性能是主要问题。</p>
+
+<p>但当客户开始使用几百甚至几千颗GPU共同训练模型时，GPU之间的数据传输就会成为新的瓶颈。</p>
+
+<p>如果GPU计算速度很快，但网络传输跟不上，整个系统的计算效率就会下降。</p>
+
+<p>Mellanox提供的InfiniBand、高速网络适配器和交换机技术，恰好解决了这个问题。</p>
+
+<p>收购完成后，英伟达可以同时提供计算芯片和高速网络。</p>
+
+<p>这使得英伟达的销售对象逐渐从一颗GPU，变成一整套数据中心计算系统。</p>
+
+<p>后来NVLink、InfiniBand、Spectrum-X和BlueField等产品的发展，都可以看到这次收购的战略延续。</p>
+
+<p>这笔交易的价值不只是增加网络业务收入，更重要的是提高英伟达在整个数据中心架构中的参与程度。</p>
+
+<h3>2. DPU：英伟达希望进入每一个数据中心节点</h3>
+
+<p>在FY2021 Q4业绩会上，黄仁勋还专门谈到了BlueField DPU。</p>
+
+<p>他当时提出，未来每一个数据中心节点都可能配置DPU，并认为大约五年后这一趋势会逐渐形成。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image5.webp" alt="图片"></p>
+
+<p>因为未来云计算将是多租户环境。</p>
+
+<p>不同企业、不同应用共享数据中心的计算资源，安全隔离、网络管理和存储管理会越来越复杂。</p>
+
+<p>传统方式下，这些基础设施管理任务大量运行在CPU上。</p>
+
+<p>黄仁勋希望通过DPU，将基础设施管理、安全和网络处理从应用计算中分离出来。</p>
+
+<p>这样，GPU和CPU就可以更加专注于实际计算任务。</p>
+
+<p>这反映出英伟达的另一个野心：不只是进入GPU市场，而是尽可能参与数据中心内部更多关键计算环节。</p>
+
+<p>不过，DPU的实际商业化程度仍需要继续验证。公司没有单独披露BlueField的完整收入和市场渗透率，不能仅凭当年的战略判断就认定每个数据中心节点都已经部署DPU。</p>
+
+<h3>3. 为什么还要收购Arm？</h3>
+
+<p>2020年9月，英伟达宣布计划以400亿美元收购Arm。</p>
+
+<p>当时管理层的战略逻辑很清楚：</p>
+
+<p>未来计算架构需要CPU、GPU和DPU协同工作。</p>
+
+<p>GPU负责大规模并行计算，CPU负责通用计算和系统调度，DPU负责网络、安全及基础设施管理。</p>
+
+<p>Arm拥有广泛的低功耗CPU架构和授权生态，如果能够与英伟达结合，就有机会形成更加完整的数据中心计算平台。</p>
+
+<p>但这笔收购最终在2022年因为监管阻力而终止，英伟达承担了约13.6亿美元的相关终止费用。</p>
+
+<p>从结果来看，这是一笔没有成功完成的收购。</p>
+
+<p>但战略方向没有改变。</p>
+
+<p>英伟达后来推出Grace CPU，并继续发展Vera CPU，逐渐形成自己的CPU产品体系。</p>
+
+<p>这说明收购只是实现战略的手段，真正重要的是管理层希望解决什么问题。</p>
+
+<h3>4. Omniverse：寻找AI以外的第二个产业级平台</h3>
+
+<p>这一时期，英伟达还在积极推进Omniverse。</p>
+
+<p>它并不是传统意义上的3D设计软件，而是希望通过实时仿真、物理模拟和数字孪生技术，让工业企业在虚拟环境中设计、测试和运营真实世界的设备与工厂。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image6.webp" alt="图片"></p>
+
+<p>例如汽车制造商可以先在虚拟环境中模拟生产线，机器人公司可以先在数字世界训练机器人，再将训练结果应用到现实设备。</p>
+
+<p>这实际上是把GPU计算平台延伸到了工业设计和制造领域。</p>
+
+<p>黄仁勋在2022年年度股东材料中反复强调，英伟达通过新芯片、新软件和新系统打开新的市场。</p>
+
+<p>这也是他一直坚持的资本配置方式：不只是围绕现有市场做产品迭代，而是通过研发创造新的市场。</p>
+
+<p>但Omniverse至今没有单独披露完整的收入规模，不能简单将其技术影响力等同于已经形成大规模商业收入。</p>
+
+<h2>四、2023年：ChatGPT引爆AI，英伟达终于迎来战略兑现</h2>
+
+<p>2023年2月，英伟达FY2023 Q4业绩会。</p>
+
+<p>这场会议非常重要，因为ChatGPT已经出现，生成式AI开始改变市场对计算需求的预期。</p>
+
+<p>不过，当时英伟达的财务表现并不好。</p>
+
+<p>FY2023全年营收269.7亿美元，与上一年基本持平，净利润同比下降55%，毛利率从64.9%下降至56.9%。</p>
+
+<p>但数据中心业务收入达到150.1亿美元，同比增长41%，已经超过游戏业务，成为公司最大的业务板块。</p>
+
+<p>在这场业绩会上，黄仁勋提出了一个新的商业模式：NVIDIA AI Cloud。</p>
+
+<p>过去，企业如果想开发自己的AI模型，需要购买昂贵的GPU服务器、搭建计算集群、开发软件系统。</p>
+
+<p>这对大多数企业来说门槛非常高。</p>
+
+<p>英伟达希望与微软、谷歌、甲骨文等云服务商合作，把自己的AI基础设施部署在云平台中，让企业可以直接使用。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image7.webp" alt="图片"></p>
+
+<p>同时推出DGX Cloud、NVIDIA AI Enterprise，以及NeMo、BioNeMo等模型和软件工具。</p>
+
+<p>这意味着英伟达不再只想向云厂商卖GPU，还希望通过云平台直接触达更多AI开发者和企业客户。</p>
+
+<p>黄仁勋当时提到，公司正在与全球约1万家AI初创企业合作。</p>
+
+<p>这里的商业逻辑非常值得研究：英伟达不需要自己开发所有AI应用，也不需要自己成为最大的AI软件公司。</p>
+
+<p>只要它能够成为AI开发者最愿意使用的计算平台，就可以让大量下游企业围绕它的生态创造产品。</p>
+
+<p>云厂商负责提供基础设施和客户触达，英伟达提供计算平台、软件和开发工具，AI公司则负责开发最终应用。</p>
+
+<p>这是一种平台型商业模式。</p>
+
+<h2>五、2023—2024年：CUDA真正成为英伟达最重要的护城河</h2>
+
+<p>2023年8月，FY2024 Q2业绩会。</p>
+
+<p>这场会议中，黄仁勋对英伟达的竞争优势做了一次非常系统的解释。</p>
+
+<p>他将优势归纳为几个方面：</p>
+
+<p>第一，计算架构。GPU架构可以同时支持数据处理、AI训练、推理、图像处理和推荐系统等不同任务。</p>
+
+<p>第二，安装基础。英伟达拥有庞大的CUDA兼容GPU基础，开发者能够通过这套体系接触大量用户和计算资源。</p>
+
+<p>第三，生态覆盖。英伟达的产品已经进入云计算、企业数据中心、工作站、工业边缘设备和机器人等不同领域。</p>
+
+<p>第四，规模与迭代速度。英伟达能够持续投入研发，并不断推出新的产品。</p>
+
+<p>黄仁勋还透露，过去公司大约每两年推出一代新架构，现在已经将产品迭代速度提高到大约每六个月推出新产品。</p>
+
+<p>这里有一个非常值得注意的细节。</p>
+
+<p>当时NVIDIA AI Enterprise包含约4500个软件包和软件库，以及约10000个相互依赖关系。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image8.webp" alt="图片"></p>
+
+<p>这些软件需要不断更新和优化，才能保证不同硬件、操作系统、模型和应用之间正常运行。</p>
+
+<p>这才是CUDA生态的真实价值。</p>
+
+<p>竞争对手可以设计一颗性能不错的GPU，但要建立一套经过多年验证的软件体系，让开发者愿意在上面开发产品，需要很长时间。</p>
+
+<p>不过，投资人也需要区分软件生态价值和软件收入。</p>
+
+<p>当时管理层透露，NVIDIA AI Enterprise等软件业务的年收入规模还只是数亿美元级别。</p>
+
+<p>所以，CUDA最大的价值并不一定是独立的软件订阅收入，而是通过软件生态提高硬件平台的吸引力、客户迁移成本和产品销售能力。</p>
+
+<p>这也是英伟达与普通芯片公司的最大区别之一。</p>
+
+<h2>六、2024—2025年：从卖GPU转向卖整套AI计算系统</h2>
+
+<p>随着生成式AI需求爆发，英伟达的业务开始出现前所未有的增长。</p>
+
+<p>FY2024全年营收609.2亿美元，数据中心收入475.3亿美元。</p>
+
+<p>FY2025全年营收达到1305亿美元，数据中心收入达到1151.9亿美元。</p>
+
+<p>数据中心已经成为公司绝对核心的收入来源。</p>
+
+<p>但这一阶段，黄仁勋的战略思考又向前推进了一步。</p>
+
+<p>他开始强调：英伟达销售的不是单颗GPU，而是完整的AI计算系统。</p>
+
+<p>以Blackwell为例，它不仅包括GPU，还涉及Grace CPU、NVLink、网络交换机、系统软件、机柜设计、液冷和电源管理。</p>
+
+<p>为什么要把产品做得如此复杂？</p>
+
+<p>因为未来AI模型越来越大，训练和推理都需要大量GPU协同工作。</p>
+
+<p>如果只销售GPU，客户还需要自行解决网络、散热、系统集成和软件优化问题。</p>
+
+<p>而英伟达将这些环节整合起来，可以帮助客户更快地部署AI数据中心，也能提高整个系统的计算效率。</p>
+
+<p>这使得英伟达的单个销售订单价值不断扩大。</p>
+
+<h3>推理市场为什么会成为下一轮增长引擎？</h3>
+
+<p>在FY2025 Q4业绩会上，黄仁勋提出了一个重要判断：</p>
+
+<p>AI正在从传统生成式AI向推理型AI发展。</p>
+
+<p>过去，AI模型训练完成后，用户提出问题，模型直接生成答案。</p>
+
+<p>而推理型模型可能需要进行多轮思考、验证和计算，才能生成更好的答案。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image9.webp" alt="图片"></p>
+
+<p>黄仁勋认为，部分复杂推理任务的计算量可能达到传统推理任务的100倍。</p>
+
+<p>这个数字是针对特定推理模型和任务的管理层估计，并不意味着每一次AI请求都会增加100倍算力。</p>
+
+<p>但它揭示了一个新的市场逻辑：</p>
+
+<p>AI模型越聪明，可能需要越多计算资源。</p>
+
+<p>以前市场主要关注训练一个模型需要多少GPU，现在还需要关注模型在实际运行过程中消耗多少算力。</p>
+
+<p>这意味着AI计算需求有机会从一次性训练支出，变成持续发生的推理消费。</p>
+
+<p>英伟达推出Blackwell，就是希望同时满足预训练、后训练和推理时计算的需求。</p>
+
+<h3>经营结果：技术升级带来了新的利润，也带来了新的挑战</h3>
+
+<p>FY2025 Blackwell开始量产交付。</p>
+
+<p>管理层当时预计，在产品爬坡阶段，毛利率会暂时下降到70%出头，优先保证系统交付，之后再通过制造效率和成本优化改善利润率。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image10.webp" alt="图片"></p>
+
+<p>FY2026全年营收达到2159亿美元，数据中心收入1937亿美元。</p>
+
+<p>但全年毛利率从FY2025的75.0%下降至71.1%。</p>
+
+<p>其中既有从Hopper系统向Blackwell整机系统转型带来的产品结构变化，也受到H20库存及采购义务相关45亿美元费用的影响。</p>
+
+<p>这说明即使技术和需求都非常强，系统复杂度、供应链成本以及产品迭代仍然会影响公司的利润表现。</p>
+
+<h2>七、2026年：英伟达开始从AI芯片公司走向AI基础设施公司</h2>
+
+<p>截至2026年12月，英伟达的战略已经进入新的阶段。</p>
+
+<p>FY2026全年营收达到2159亿美元，其中数据中心收入1937亿美元，占总收入接近90%。</p>
+
+<p>数据中心业务内部也出现了重要变化：</p>
+
+<p>计算收入约1624亿美元，网络收入约314亿美元。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image11.webp" alt="图片"></p>
+
+<p>这意味着网络业务已经不再只是GPU销售的附属品，而是逐渐成为数据中心业务的重要组成部分。</p>
+
+<p>在FY2027 Q3业绩会上，管理层进一步强调，英伟达销售的是完整的AI基础设施，包括CPU、GPU、NVLink、InfiniBand、以太网、DPU和系统软件。</p>
+
+<h3>1. Agentic AI：AI开始从回答问题走向完成任务</h3>
+
+<p>管理层认为，未来AI将不只是回答用户的问题，而是能够自己思考、调用工具、访问数据库、运行程序并完成任务。</p>
+
+<p>这就是Agentic AI。</p>
+
+<p>与传统问答相比，智能体可能需要连续运行更长时间，调用更多模型和工具。</p>
+
+<p>因此，单次任务可能产生更多Token和更高的计算需求。</p>
+
+<p>在FY2027 Q3业绩会上，管理层引用OpenRouter的数据，称AI Token使用量同比增长35倍，智能体工作负载约占Token使用量的80%。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image12.webp" alt="图片"></p>
+
+<p>这些是管理层引用的行业使用数据，并非英伟达审计确认的市场总量。</p>
+
+<p>但它反映出一个值得关注的变化：AI正在从用户偶尔使用的工具，逐渐转变为持续运行的计算服务。</p>
+
+<h3>2. Vera Rubin：继续扩大系统级竞争优势</h3>
+
+<p>英伟达开始交付Vera Rubin平台。</p>
+
+<p>它不仅包括新一代GPU，还包括Vera CPU、NVLink交换机、网络产品和DPU。</p>
+
+<p>管理层在FY2027 Q3披露，Vera Rubin在首个量产交付季度贡献了接近200亿美元收入，并称其为公司历史上爬坡最快的产品。</p>
+
+<p>同时，管理层预计FY2028收入同比增长约75%。</p>
+
+<p>这是公司提供的前瞻性预期，而不是已经实现的业绩。</p>
+
+<p>值得注意的是，英伟达希望保持每年推进新架构的节奏，并持续通过芯片、网络、系统、算法和软件的协同设计，提高每瓦电力所能产生的计算能力。</p>
+
+<p>这意味着未来的竞争不再只是GPU性能，而是整个AI数据中心的经济效率。</p>
+
+<h3>3. 主权AI：国家也成为新的客户</h3>
+
+<p>过去英伟达的主要客户是大型云厂商和互联网公司。</p>
+
+<p>现在越来越多国家开始考虑建设自己的AI基础设施。</p>
+
+<p>原因很简单：</p>
+
+<p>AI逐渐成为重要的基础设施，各国希望掌握自己的数据、模型和计算能力。</p>
+
+<p>管理层披露，FY2026主权AI业务收入超过300亿美元，同比增长三倍以上。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image13.webp" alt="图片"></p>
+
+<p>这意味着英伟达的客户结构有机会从少数大型云厂商进一步扩展到各国政府、研究机构和本地云计算企业。</p>
+
+<h3>4. Physical AI：将AI从数字世界带入现实世界</h3>
+
+<p>这是黄仁勋长期布局的另一个方向。</p>
+
+<p>英伟达正在将计算平台延伸到机器人、自动驾驶、工业制造和数字孪生。</p>
+
+<p>例如：Isaac和GR00T用于机器人开发；DRIVE用于自动驾驶；Omniverse用于工业数字孪生；Cosmos用于物理世界模拟和模型训练。</p>
+
+<p>FY2027 Q3管理层披露，Physical AI相关收入同比接近增长三倍，预计全年将超过250亿美元。</p>
+
+<p>不过，这个分类涉及多个产品和市场，不能简单等同于传统汽车业务收入。</p>
+
+<p>从长期看，Physical AI确实有很大的想象空间，但工业和机器人市场的商业化速度，仍然需要实际订单和现金流来验证。</p>
+
+<hr />
+
+<h2>八、管理层过去十年的战略，兑现如何？</h2>
+
+<p>把上述会议串联起来，可以发现英伟达的战略主线其实非常稳定。我认为可以得出三个结论。</p>
+
+<p>第一，英伟达的核心战略判断具有很高的一致性。</p>
+
+<p>从2017年开始，黄仁勋就一直在强调GPU计算、软件生态和全栈平台。</p>
+
+<p>后来公司在网络、CPU、DPU、AI软件和数据中心系统上的投入，并不是突然出现的新方向，而是原有战略的自然延伸。</p>
+
+<p>第二，管理层的资本配置能力值得认可，但并不是每一笔投资都成功。</p>
+
+<p>Mellanox收购成功补齐了网络能力，Arm收购则因为监管失败。</p>
+
+<p>自动驾驶和Omniverse也没有像数据中心AI一样迅速形成规模化收入。</p>
+
+<p>所以不能把管理层提出的所有新市场都视为已经兑现的增长机会。</p>
+
+<p>第三，管理层对长期产业方向的判断，比对具体商业化时间表的判断更可靠。</p>
+
+<p>2019年的RTX市场接受度、自动驾驶商业化时间，以及DPU的市场渗透速度，都说明产业发展有自己的节奏。</p>
+
+<p>长期方向正确，不意味着每一项业务都能按照管理层最初设想的时间兑现。</p>
+
+<hr />
+
+<h2>九、未来值得关注的增长机会与风险</h2>
+
+<p>从目前的产品和战略部署看，我认为英伟达未来主要有三个增长方向。</p>
+
+<h3>1. 传统数据中心向AI基础设施升级</h3>
+
+<p>这是当前最确定的市场。</p>
+
+<p>过去的数据中心主要围绕CPU通用计算设计，未来会逐渐增加GPU、网络、AI存储和专用计算设备。</p>
+
+<p>这意味着英伟达不仅可以销售新一代GPU，还可以通过网络、CPU、DPU和系统升级持续提高单个数据中心的销售价值。</p>
+
+<h3>2. Agentic AI带来的推理需求</h3>
+
+<p>如果AI智能体真正进入企业日常工作，AI计算需求就可能从训练阶段的一次性投入，转变为持续发生的服务消费。</p>
+
+<p>但这里有一个关键问题：Token使用量增长，不等于客户一定愿意支付相应的费用。</p>
+
+<p>如果Token价格持续下降，或者客户无法通过AI创造足够的经济价值，算力需求的增长就可能低于预期。</p>
+
+<p>因此需要观察最终客户的AI收入、算力利用率、Token价格和资本回报。</p>
+
+<h3>3. Physical AI带来的长期市场</h3>
+
+<p>机器人、自动驾驶、工业仿真等领域有机会成为下一代计算平台。</p>
+
+<p>英伟达已经提前投入了芯片、软件和开发工具。</p>
+
+<p>但与云计算相比，这些市场涉及硬件成本、安全、监管、实际场景和客户采购决策，商业化周期可能更长。</p>
+
+<p>不能因为技术领先就直接推导出收入高速增长。</p>
+
+<h3>4. 需要警惕的一个新变化：英伟达开始承担更多基础设施和信用风险</h3>
+
+<p>这是FY2027 Q3业绩会中非常值得投资人关注的内容。</p>
+
+<p>截至2026年10月25日，英伟达披露：供应与产能承诺达到3900亿美元；云服务协议承诺达到280亿美元；尚未开始的数据中心租赁承诺达到740亿美元；Neocloud相关云服务承诺达到320亿美元。</p>
+
+<p><img src="https://dupontmaster.oss-cn-hangzhou.aliyuncs.com/blog/admin/nvidia-ten-year-management-review/20261218-image14.webp" alt="图片"></p>
+
+<p>对部分基础设施项目的担保最大名义风险敞口达到1180亿美元。</p>
+
+<p>这里需要区分：上述供应和基础设施承诺不等于已经支付的现金，也不等于全部已经形成资产负债表负债。其中部分协议存在融资、建设、交付等生效条件，部分供应协议在正式下单前可以调整或取消，但改变协议可能产生额外成本。</p>
+
+<p>1180亿美元担保也不是已经发生的损失。截至披露日，公司尚未因这些担保支付款项。</p>
+
+<p>但这些数字反映出英伟达的商业模式正在发生变化。</p>
+
+<p>过去，英伟达主要负责研发芯片和销售系统。</p>
+
+<p>现在，它还在帮助客户解决土地、电力、数据中心建设和融资问题。</p>
+
+<p>这样做有合理性：如果客户有需求，但缺乏资金或基础设施，就算英伟达有GPU，也无法完成销售。</p>
+
+<p>但这也意味着新的风险：如果最终AI应用不能产生足够的经济回报，客户融资能力下降，数据中心建设延期，英伟达可能面临采购承诺、云服务协议和担保风险。</p>
+
+<p>未来研究英伟达，不能只看GPU出货量，还要看整个AI产业链最终能否赚到钱。</p>
+
+<hr />
+
+<h2>十、总结：英伟达真正的护城河是什么？</h2>
+
+<p>回顾英伟达十年的业绩会，我认为它最值得研究的地方，并不是黄仁勋准确预测了ChatGPT，而是他在AI大规模商业化之前，就已经持续投入了一套完整的计算平台。</p>
+
+<p>从CUDA到GPU，从GPU到网络，再到CPU、DPU、整机柜、软件和云端服务。</p>
+
+<p>英伟达不断扩大自己在计算产业中的参与程度。</p>
+
+<p>它希望客户不仅购买一颗GPU，而是把整个AI基础设施建立在英伟达的技术体系之上。</p>
+
+<p>这才是它最重要的护城河。</p>
+
+<p>黄仁勋过去十年的战略主线高度一致，Mellanox收购、CUDA生态、数据中心系统和Blackwell产品周期都证明了管理层较强的战略执行能力。</p>
+
+<p>我认为，英伟达已经证明了自己是一家具有长期战略眼光和强大执行能力的企业。</p>
+
+<p>但对于投资人来说，优秀的企业与优秀的投资价格是两回事。</p>
+
+<p>真正需要研究的，不只是英伟达未来能卖出多少GPU，而是AI基础设施最终能够创造多少经济价值，以及这些价值有多少能够沉淀为英伟达长期、可持续的自由现金流。</p>
+
+<p>这才是判断英伟达未来十年投资价值的核心。</p>
+
+<hr />
+
+<h2>投研说明</h2>
+
+<p>访问dupontmaster.com，用直观的财务模型和长期数据拆解你关注的公司，让投资分析更清晰、更有依据。</p>
+
+<p>免责声明：本文仅为个人研究与思考记录，不构成任何投资建议或证券买卖依据。市场有风险，投资需谨慎。</p>
+
+      <div class="source-box"><strong>资料来源：</strong>英伟达2017—2026年业绩会记录、公司财报、公告与公开访谈；DupontMaster 整理。</div>
+      <div class="cta-box"><h3>用 DupontMaster 拆解企业资本回报</h3><p>从利润率、资产周转和财务杠杆重新理解一家企业。</p><a href="https://app.dupontmaster.com/">开始分析</a></div>
+    </div>
+  </div>
+  <footer>© 2026 DupontMaster · 本文不构成投资建议</footer>
+  <script src="/assets/article-v2.js"></script>
+</body>
+</html>
